@@ -1,0 +1,5 @@
+usuario_teste
+aluno_lab
+operador_demo
+
+msfadmin
